@@ -189,9 +189,8 @@ function handleAudioStream(response, onComplete) {
 
 // ========== API FUNCTIONS ==========
 
-// Local dev talks to Flask on :5000; when deployed, use same-origin relative URLs
-const isLocal = ["localhost", "127.0.0.1", ""].includes(location.hostname);
-const API_BASE = isLocal ? "http://127.0.0.1:5000" : "";
+// Base URL comes from config.js
+const API_BASE = window.APP_CONFIG.API_BASE;
 const startStoryApiUrl = API_BASE + "/start-story";
 
 
