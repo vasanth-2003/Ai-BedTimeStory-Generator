@@ -2,7 +2,7 @@
 
 // After deploying the backend folder on Vercel, paste its URL here
 // (no trailing slash), e.g. "https://my-story-backend.vercel.app"
-const PRODUCTION_API_BASE = "";
+const PRODUCTION_API_BASE = "https://ai-bed-time-story-generator.vercel.app";
 
 (function () {
     const isLocal = ["localhost", "127.0.0.1", ""].includes(location.hostname);
